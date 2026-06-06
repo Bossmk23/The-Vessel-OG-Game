@@ -1,0 +1,12 @@
+body{
+    margin:0;
+    background:#081421;
+    display:flex;
+    justify-content:center;
+    overflow:hidden;
+}
+
+#game-container{
+    width:60vw;
+    height:100vh;
+}
